@@ -1,0 +1,16 @@
+{
+  "name": "practicematch",
+  "version": "1.2.0",
+  "private": true,
+  "description": "An offline algorithm practice recommender with a personal study notebook.",
+  "scripts": {
+    "start": "node server.js",
+    "test": "node --test test.js",
+    "evaluate": "node evaluate.js",
+    "evaluate:holdout": "node evaluate.js --holdout",
+    "train": "node train.js"
+  },
+  "engines": {
+    "node": ">=18"
+  }
+}
